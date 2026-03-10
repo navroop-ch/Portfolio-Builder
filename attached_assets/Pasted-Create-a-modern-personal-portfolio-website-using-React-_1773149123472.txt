@@ -1,0 +1,175 @@
+Create a modern personal portfolio website using React and Tailwind CSS. The portfolio should be designed for recruiters and hiring managers evaluating candidates for Data Science and Product roles.
+The design should be clean, modern, and professional, with dark mode as default and a light/dark toggle. The site must be fully responsive for desktop, tablet, and mobile.
+Tech Stack
+React (Vite setup)
+Tailwind CSS
+React Icons
+Framer Motion for subtle animations
+Deployed-ready configuration
+Website Structure
+Create the following sections:
+1. Navbar
+Sticky navigation bar with links to:
+Home
+About
+Projects
+Experience
+Skills
+Resume
+Contact
+Features:
+Dark/light mode toggle
+Smooth scrolling
+Mobile hamburger menu
+2. Hero / Home Section
+Display:
+Name: Navroop Chandwani
+Headline:
+Product Enthusiast with Data Science Experience
+Short intro paragraph explaining:
+interest in product and data
+focus on building data-driven products
+curiosity about technology and business impact
+Include:
+CTA buttons
+"View Projects"
+"Download Resume"
+Social icons linking to:
+LinkedIn
+https://www.linkedin.com/in/navroopchandwani/
+GitHub
+https://github.com/navroop-ch
+Email
+navroop.chandwani@mail.utoronto.ca
+Location:
+India
+Include subtle entrance animations.
+3. About Section
+Professional bio describing:
+background in computer science and mathematics
+interest in data science, AI, and product thinking
+experience analyzing data and solving business problems
+passion for building user-centric products
+Include profile image placeholder.
+4. Skills Section
+Create categorized skill groups:
+Data Science
+Python
+Pandas
+NumPy
+Scikit-learn
+SQL
+Data Visualization
+Machine Learning
+Supervised Learning
+Model Evaluation
+Feature Engineering
+Product Skills
+Product Strategy
+Experimentation
+Metrics & Analytics
+A/B Testing
+Tools
+Git
+GitHub
+Jupyter
+Tableau / Power BI
+AWS (placeholder)
+Display skills as modern badges/cards.
+5. Projects Section
+Display 4 project cards with placeholder information.
+Each project card should contain:
+Project title
+Short description
+Technologies used
+GitHub link button
+Live demo button
+Hover animation
+Use placeholder content like:
+Project 1: Data Science Project
+Description: Placeholder description for a machine learning or analytics project.
+Technologies: Python, Pandas, Scikit-learn
+Project 2: Machine Learning Model
+Description: Placeholder for predictive modeling project.
+Project 3: Product Analytics Case Study
+Description: Placeholder for product metrics or growth analysis project.
+Project 4: Data Visualization Dashboard
+Description: Placeholder for analytics dashboard project.
+Make project cards easily replaceable later.
+6. Experience Section
+Timeline-style layout.
+Add placeholder entries such as:
+Data Science Project Experience
+Product Case Study Work
+Research / Analytics Experience
+Each item should include:
+role title
+organization
+dates
+bullet achievements
+7. Resume Section
+Include:
+Resume preview placeholder
+Download Resume button
+The download button should reference:
+/resume.pdf
+Leave instructions in comments for replacing with actual resume file.
+8. Contact Section
+Contact form with fields:
+Name
+Email
+Message
+Include submit button.
+For now the form can log to console or show success message.
+Also show:
+Email
+navroop.chandwani@mail.utoronto.ca
+LinkedIn
+https://www.linkedin.com/in/navroopchandwani/
+GitHub
+https://github.com/navroop-ch
+9. Footer
+Include:
+name
+social icons
+copyright
+quick links
+UI/Design Requirements
+Dark theme default
+Toggle to light theme
+Tailwind styling
+Smooth scrolling
+Subtle animations
+Card-based layout
+Professional typography
+Consistent spacing
+Mobile-first responsive design
+Code Organization
+Create a clean structure:
+src
+components
+Navbar.jsx
+Hero.jsx
+About.jsx
+Skills.jsx
+Projects.jsx
+Experience.jsx
+Resume.jsx
+Contact.jsx
+Footer.jsx
+pages
+Home.jsx
+App.jsx
+Use reusable components and clean code.
+Extra Features
+SEO-friendly title and meta tags
+Accessible semantic HTML
+Lazy loading images
+Smooth hover effects
+Deployment
+Ensure the site can be deployed directly on Replit with a public URL.
+Include instructions on:
+replacing project placeholders
+adding resume file
+updating profile image
+editing project data
