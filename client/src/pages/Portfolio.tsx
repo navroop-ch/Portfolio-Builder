@@ -15,9 +15,9 @@ export default function Portfolio() {
       <main className="flex-grow">
         <Hero />
         <About />
+        <Experience />
         <Skills />
         <Projects />
-        <Experience />
         <Resume />
         <Contact />
       </main>

@@ -7,10 +7,10 @@ const EXPERIENCES = [
     date: "Nov 2024 – Sept 2025",
     location: "Toronto, ON",
     bullets: [
-      "Partnered with enterprise clients during system implementation and post-go-live support, advising on NetSuite best practices.",
-      "Provided technical support to global clients, resolving configuration errors, integration failures, and workflow issues.",
-      "Resolved database errors and collaborated with engineering teams to prioritize bug fixes and enhance support tools.",
-      "Delivered technical documentation and knowledge sessions that reduced support requests by 15%."
+      "Drove enterprise adoption for 100+ customers by leading client-facing implementation and post-go-live support for large-scale ERP deployments.",
+      "Resolved 15 high-priority product and integration issues weekly across configuration, workflow, and database layers, eliminating 20% of recurring production defects.",
+      "Decreased repeat support requests by 25% through consultative knowledge-transfer sessions and technical documentation.",
+      "Enabled customer IT teams to independently maintain and extend their NetSuite environments."
     ]
   },
   {
@@ -19,21 +19,21 @@ const EXPERIENCES = [
     date: "May 2022 – May 2023",
     location: "Waterloo, ON",
     bullets: [
-      "Conducted time-series analysis using Monte Carlo simulations, improving device localization accuracy to 90%.",
-      "Engineered features and implemented ML classifiers (KNN, Random Forest, Naive Bayes) for motion detection.",
-      "Developed Bayesian network models in Python with performance validation using F1 scores and confusion matrices.",
-      "Presented findings to cross-disciplinary teams of 30+ engineers, ensuring project milestones were met."
+      "Advanced human motion detection by designing feature engineering pipelines and ML classifiers (Random Forest, Naive Bayes) for Wi-Fi sensing systems.",
+      "Reached 90% device localization accuracy by analyzing large-scale Wi-Fi time-series data using Monte Carlo simulations and statistical modeling.",
+      "Accelerated experimentation cycles by translating ML outputs into product-ready insights in close collaboration with data science and engineering teams.",
+      "Strengthened platform scalability by validating models using precision, recall, F1 scores, and confusion matrices."
     ]
   },
   {
     role: "Graduate Research Assistant",
     org: "University of Toronto",
-    date: "Sept 2024 – Present",
+    date: "Sept 2024 – Current",
     location: "Mississauga, ON",
     bullets: [
-      "Reviewed and graded student assignments on resumes, cover letters, and job search strategies.",
-      "Suggested curriculum improvements including case studies and interactive exercises for 300+ students.",
-      "Collaborated with program managers to evaluate and enhance Work-Readiness Modules for professional development."
+      "Improved co-op placement outcomes by grading and providing detailed feedback on 1,000+ submissions per term.",
+      "Streamlined assessment operations by formalizing grading rubrics, accelerating turnaround time by 30%.",
+      "Supported scalability of the experiential education program for 300+ active co-op students annually."
     ]
   }
 ];

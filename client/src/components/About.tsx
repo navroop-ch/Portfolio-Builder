@@ -18,9 +18,10 @@ export function About() {
         
         <div className="md:col-span-3 space-y-6 text-lg text-muted-foreground leading-relaxed">
           <p>
-            With a strong foundation in <strong className="text-foreground font-semibold">Computer Science and Mathematics</strong>, 
-            I bring a deeply analytical mindset to product problem-solving. My journey 
-            has been fueled by a fascination with how data can unveil hidden patterns and drive impactful business decisions.
+            I'm a <strong className="text-foreground font-semibold">Computer Science and Mathematics</strong> graduate 
+            from the University of Toronto (Dean's List Scholar, Sept 2019 – June 2024) with a deeply analytical mindset. 
+            My academic foundation in rigorous mathematics and computational thinking has shaped my approach to 
+            problem-solving and data analysis.
           </p>
           <p>
             I specialize in <strong className="text-foreground font-semibold">Data Science, AI, and Product Thinking</strong>. 

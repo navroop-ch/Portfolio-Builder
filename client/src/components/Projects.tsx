@@ -20,14 +20,6 @@ const PROJECTS = [
     date: "February 2024"
   },
   {
-    title: "Wi-Fi Sensing & Motion Detection",
-    description: "Conducted time-series analysis of Wi-Fi sensing data using Monte Carlo simulations and statistical modeling. Improved device localization accuracy to 90% and engineered ML classifiers (KNN, Random Forest, Naive Bayes).",
-    tech: ["Python", "Machine Learning", "Statistical Modeling", "Signal Processing"],
-    github: "https://github.com/navroop-ch",
-    demo: "#",
-    date: "2022 – 2023"
-  },
-  {
     title: "Intelligent Auto-scaling Research",
     description: "Co-authored research paper on machine learning and reinforcement learning for cloud infrastructure auto-scaling. Published in 'Advances in Data-Driven Computing and Intelligent Systems' (Springer, Vol. 2, 2024).",
     tech: ["Machine Learning", "Reinforcement Learning", "Cloud Systems", "Research"],
