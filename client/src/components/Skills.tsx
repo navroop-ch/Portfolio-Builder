@@ -5,12 +5,12 @@ const SKILL_CATEGORIES = [
   {
     title: "Data Science",
     icon: <Database className="w-5 h-5" />,
-    skills: ["Python", "Pandas", "NumPy", "Scikit-learn", "SQL"],
+    skills: ["Python", "R", "Java", "SQL", "Pandas", "NumPy", "SciPy"],
   },
   {
     title: "Machine Learning",
     icon: <BrainCircuit className="w-5 h-5" />,
-    skills: ["Supervised Learning", "Model Evaluation", "Feature Engineering", "Predictive Analytics"],
+    skills: ["PyTorch", "TensorFlow", "Scikit-learn", "LLM Integration", "Sentiment Analysis", "Topic Modeling", "Text Classification", "Feature Engineering", "Anomaly Detection"],
   },
   {
     title: "Product Skills",
@@ -18,9 +18,9 @@ const SKILL_CATEGORIES = [
     skills: ["Product Strategy", "Experimentation", "Metrics & Analytics", "A/B Testing", "User Research"],
   },
   {
-    title: "Tools & Vis",
+    title: "Frameworks & Tools",
     icon: <PenTool className="w-5 h-5" />,
-    skills: ["Git", "GitHub", "Jupyter", "Tableau", "Power BI", "AWS"],
+    skills: ["Git", "GitHub", "Jupyter", "Tableau", "Power BI", "Docker", "REST APIs", "AWS"],
   },
 ];
 

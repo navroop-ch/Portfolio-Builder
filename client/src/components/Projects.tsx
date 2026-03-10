@@ -4,32 +4,36 @@ import { Button } from "@/components/ui/button";
 
 const PROJECTS = [
   {
-    title: "Customer Churn Predictor",
-    description: "Built a machine learning pipeline using Python and Scikit-learn to predict customer churn. Engineered features from raw usage logs and achieved 85% accuracy. Deployed as a microservice on AWS.",
-    tech: ["Python", "Scikit-learn", "AWS", "Pandas"],
+    title: "VanGogh Style Painting Generator",
+    description: "Built and trained a CycleGAN to generate Van Gogh-style transformations of photos. Achieved 85% style-transfer accuracy using FID metrics. Demonstrates advanced deep learning techniques for artistic style transfer.",
+    tech: ["PyTorch", "TensorFlow", "CycleGAN", "MatplotLib"],
     github: "https://github.com/navroop-ch",
     demo: "#",
+    date: "October 2023"
   },
   {
-    title: "A/B Testing Analytics Dashboard",
-    description: "Developed an interactive dashboard in Tableau for product managers to monitor experiment metrics. Reduced reporting time by 40% and enabled self-serve analytics for non-technical stakeholders.",
-    tech: ["Tableau", "SQL", "Product Metrics", "Data Vis"],
+    title: "EduConnect",
+    description: "Engineered a collaborative platform with real-time messaging, scheduling, and announcements. Deployed Flask microservices and PostgreSQL backend for scalable, responsive performance serving collaborative learning workflows.",
+    tech: ["Flask", "React", "JavaScript", "PostgreSQL", "REST API", "Microservices"],
     github: "https://github.com/navroop-ch",
     demo: "#",
+    date: "February 2024"
   },
   {
-    title: "E-Commerce Recommendation Engine",
-    description: "Designed a collaborative filtering recommendation system that increased average order value by 12% in simulated tests. Processed over 100k+ transaction records to find item-item similarities.",
-    tech: ["Python", "NumPy", "Jupyter", "Machine Learning"],
+    title: "Wi-Fi Sensing & Motion Detection",
+    description: "Conducted time-series analysis of Wi-Fi sensing data using Monte Carlo simulations and statistical modeling. Improved device localization accuracy to 90% and engineered ML classifiers (KNN, Random Forest, Naive Bayes).",
+    tech: ["Python", "Machine Learning", "Statistical Modeling", "Signal Processing"],
     github: "https://github.com/navroop-ch",
     demo: "#",
+    date: "2022 – 2023"
   },
   {
-    title: "FinTech Product Growth Case Study",
-    description: "Conducted deep-dive user research and quantitative analysis to propose a new onboarding flow for a mock FinTech app. Identified a 20% drop-off point and formulated an experimentation roadmap.",
-    tech: ["Product Strategy", "User Research", "Experimentation"],
+    title: "Intelligent Auto-scaling Research",
+    description: "Co-authored research paper on machine learning and reinforcement learning for cloud infrastructure auto-scaling. Published in 'Advances in Data-Driven Computing and Intelligent Systems' (Springer, Vol. 2, 2024).",
+    tech: ["Machine Learning", "Reinforcement Learning", "Cloud Systems", "Research"],
     github: "https://github.com/navroop-ch",
     demo: "#",
+    date: "2024"
   },
 ];
 
@@ -51,7 +55,10 @@ export function Projects() {
             </div>
             
             <div className="p-8 flex flex-col flex-grow">
-              <h3 className="text-2xl font-bold font-display text-foreground mb-3">{project.title}</h3>
+              <div className="flex justify-between items-start mb-3">
+                <h3 className="text-2xl font-bold font-display text-foreground flex-grow">{project.title}</h3>
+                {project.date && <span className="text-xs font-medium px-2.5 py-1 bg-muted text-muted-foreground rounded-md ml-2 whitespace-nowrap">{project.date}</span>}
+              </div>
               <p className="text-muted-foreground mb-6 flex-grow leading-relaxed">
                 {project.description}
               </p>

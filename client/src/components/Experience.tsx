@@ -2,33 +2,38 @@ import { Section } from "./Section";
 
 const EXPERIENCES = [
   {
-    role: "Data Science Project Experience",
-    org: "University Projects / Independent Work",
-    date: "2023 - Present",
+    role: "Technical Analyst",
+    org: "Oracle",
+    date: "Nov 2024 – Sept 2025",
+    location: "Toronto, ON",
     bullets: [
-      "Built end-to-end machine learning pipelines leveraging Python, Pandas, and Scikit-learn.",
-      "Conducted exploratory data analysis (EDA) on large datasets to extract actionable business insights.",
-      "Designed and evaluated supervised learning models to predict metrics like customer churn and sales forecasting."
+      "Partnered with enterprise clients during system implementation and post-go-live support, advising on NetSuite best practices.",
+      "Provided technical support to global clients, resolving configuration errors, integration failures, and workflow issues.",
+      "Resolved database errors and collaborated with engineering teams to prioritize bug fixes and enhance support tools.",
+      "Delivered technical documentation and knowledge sessions that reduced support requests by 15%."
     ]
   },
   {
-    role: "Product Case Study Work",
-    org: "Product Thinking Forums & Hackathons",
-    date: "2022 - 2023",
+    role: "Computational Statistics Intern",
+    org: "Cognitive Systems Corp.",
+    date: "May 2022 – May 2023",
+    location: "Waterloo, ON",
     bullets: [
-      "Conceptualized data-driven product features by analyzing user pain points and market gaps.",
-      "Developed comprehensive A/B testing strategies to validate feature hypotheses before engineering hand-off.",
-      "Created wireframes and defined core product metrics (North Star, Counter metrics) for MVP launches."
+      "Conducted time-series analysis using Monte Carlo simulations, improving device localization accuracy to 90%.",
+      "Engineered features and implemented ML classifiers (KNN, Random Forest, Naive Bayes) for motion detection.",
+      "Developed Bayesian network models in Python with performance validation using F1 scores and confusion matrices.",
+      "Presented findings to cross-disciplinary teams of 30+ engineers, ensuring project milestones were met."
     ]
   },
   {
-    role: "Research / Analytics Experience",
-    org: "Academic Research Labs",
-    date: "2021 - 2022",
+    role: "Graduate Research Assistant",
+    org: "University of Toronto",
+    date: "Sept 2024 – Present",
+    location: "Mississauga, ON",
     bullets: [
-      "Gathered, cleaned, and normalized messy datasets using SQL and Python scripts.",
-      "Visualized research findings through Tableau and Matplotlib to present to non-technical stakeholders.",
-      "Applied statistical testing to validate significance of observed trends in the data."
+      "Reviewed and graded student assignments on resumes, cover letters, and job search strategies.",
+      "Suggested curriculum improvements including case studies and interactive exercises for 300+ students.",
+      "Collaborated with program managers to evaluate and enhance Work-Readiness Modules for professional development."
     ]
   }
 ];
@@ -46,7 +51,10 @@ export function Experience() {
             <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-4 gap-2">
               <div>
                 <h3 className="text-xl md:text-2xl font-bold font-display text-foreground">{exp.role}</h3>
-                <h4 className="text-lg text-primary font-medium">{exp.org}</h4>
+                <div className="flex flex-col sm:flex-row sm:gap-4 text-muted-foreground">
+                  <h4 className="text-lg text-primary font-medium">{exp.org}</h4>
+                  {exp.location && <span className="text-sm">{exp.location}</span>}
+                </div>
               </div>
               <span className="inline-block px-3 py-1 bg-muted rounded-full text-sm font-medium text-muted-foreground whitespace-nowrap self-start">
                 {exp.date}
