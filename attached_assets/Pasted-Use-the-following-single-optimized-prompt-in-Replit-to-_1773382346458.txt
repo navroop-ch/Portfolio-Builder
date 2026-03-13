@@ -1,0 +1,362 @@
+Use the following **single optimized prompt** in Replit to update the existing portfolio site. It assumes the site is already built with **React + Tailwind** and should **modify the existing codebase instead of rebuilding it**.
+
+---
+
+Update the existing **React + Tailwind personal portfolio website** with the following design, structure, and content changes. Maintain the current modern aesthetic, responsiveness, and dark-mode-first design.
+
+Do **not rebuild the site** unless necessary. Update existing components where possible.
+
+---
+
+# 1. HERO / HEADER SECTION
+
+The current hero header **“Hi, I’m …” is too visually aggressive**.
+
+Update the hero section to be **minimal and subtle**.
+
+Requirements:
+
+Remove the phrase:
+
+“Hi, I’m”
+
+Display only the name:
+
+**Navroop Chandwani**
+
+Styling requirements:
+
+* Medium-large font (not oversized)
+* Clean spacing
+* Minimalist recruiter-friendly style
+* Subtle fade-in animation
+
+Below the name show the subtitle:
+
+**Product Enthusiast with Data Science Experience**
+
+Short intro text:
+
+Interested in building data-driven products and applying machine learning to solve real-world problems.
+
+Buttons:
+
+* View Projects
+* Download Resume
+
+Social icons:
+
+LinkedIn
+[https://www.linkedin.com/in/navroopchandwani/](https://www.linkedin.com/in/navroopchandwani/)
+
+GitHub
+[https://github.com/navroop-ch](https://github.com/navroop-ch)
+
+Email
+[navroop.chandwani@mail.utoronto.ca](mailto:navroop.chandwani@mail.utoronto.ca)
+
+Location: India
+
+---
+
+# 2. PROFILE PHOTO
+
+Replace the existing profile photo with the **attached image**.
+
+Requirements:
+
+* circular crop
+* clean shadow
+* responsive
+* professional layout beside hero text
+
+Use placeholder file name:
+
+`profile.jpg`
+
+Add code comment explaining where to replace the file.
+
+---
+
+# 3. PROFESSIONAL EXPERIENCE SECTION
+
+Simplify the experience section.
+
+Remove **all bullet points**.
+
+Each entry should display only:
+
+Role
+Company
+Tools / Technologies
+Start Date – End Date
+
+Example format:
+
+Technical Product Analyst
+Oracle
+Tools: SQL, Data Analysis, Product Metrics
+Date: Month Year – Month Year
+
+Required title corrections:
+
+Oracle role → **Technical Product Analyst**
+
+Cognitive Systems role → **Data Science Intern**
+
+Use a **clean card or timeline layout**.
+
+---
+
+# 4. PROJECT STRUCTURE
+
+Reorganize projects into **three sections**:
+
+### 1️⃣ Data Science & Machine Learning
+
+(merge previous ML + Data Science sections)
+
+### 2️⃣ Software / Systems Projects
+
+### 3️⃣ Product Management Portfolio
+
+(This section will contain placeholders for now)
+
+Each section should have its own heading and project grid.
+
+---
+
+# 5. PROJECT DETAILS
+
+## Data Science & Machine Learning
+
+Project Name:
+**GAN Image Transformer**
+
+(previously “vangogh style”)
+
+Description:
+Image style transformation using Generative Adversarial Networks to convert images into artistic representations.
+
+Technologies:
+Python, PyTorch, GANs, Deep Learning, Computer Vision
+
+GitHub:
+[https://github.com/navroop-ch/GAN_Image_Transformer](https://github.com/navroop-ch/GAN_Image_Transformer)
+
+---
+
+Project Name:
+**WFH Employee Burnout Prediction**
+
+Description:
+Machine learning model predicting employee burnout risk using work-from-home behavioral and productivity data.
+
+Technologies:
+Python, Pandas, Scikit-learn, Data Preprocessing, Machine Learning
+
+GitHub:
+[https://github.com/navroop-ch/WFH-Employee-Burnout-Prediction](https://github.com/navroop-ch/WFH-Employee-Burnout-Prediction)
+
+---
+
+## Software / Systems
+
+Project Name:
+**EduConnect**
+
+Description:
+Full-stack platform designed to improve student collaboration and academic resource sharing.
+
+Technologies:
+Java, Spring Boot, REST APIs, Software Architecture
+
+GitHub:
+[https://github.com/navroop-ch/EduConnect-CSC301](https://github.com/navroop-ch/EduConnect-CSC301)
+
+---
+
+Project Name:
+**Digital Distribution System for Video Games**
+
+Description:
+Designed and implemented the backend architecture for a digital distribution platform for video games handling catalog management, transactions, and user systems.
+
+Technologies:
+Java, Object-Oriented Design, Backend Architecture, Databases
+
+GitHub:
+[https://github.com/navroop-ch/Digital_Distribution_System](https://github.com/navroop-ch/Digital_Distribution_System)
+
+---
+
+## Research Paper
+
+Project Name:
+
+**Intelligent Auto-Scaling in Cloud Infrastructure**
+
+Description:
+
+Research exploring intelligent resource allocation strategies for scalable cloud infrastructure.
+
+Technologies:
+
+Cloud Computing
+Distributed Systems
+Infrastructure Scaling
+
+Instead of GitHub link show button:
+
+**View Research Paper**
+
+Link placeholder:
+
+`intelligent-auto-scaling-paper-link`
+
+---
+
+# 6. PRODUCT MANAGEMENT PORTFOLIO SECTION
+
+Create a **new section titled:**
+
+Product Portfolio
+
+Add **3 placeholder cards** for future case studies.
+
+Each card should contain:
+
+* Case Study Title
+* Short placeholder description
+* “Coming Soon” label
+
+Example placeholders:
+
+* Product Growth Case Study
+* Product Metrics Deep Dive
+* User Experience Improvement Analysis
+
+Design the cards so **real case studies can easily replace them later**.
+
+---
+
+# 7. TECH ARSENAL SECTION
+
+Keep the **Tech Arsenal / Skills section** but **reduce the vertical space it occupies**.
+
+Improvements:
+
+* Use a **compact grid layout**
+* Reduce padding and margins
+* Display skills as **small badge-style chips**
+
+Categories:
+
+Data Science
+Machine Learning
+Product Skills
+Tools
+
+Example:
+
+Data Science:
+Python, Pandas, NumPy, SQL
+
+Machine Learning:
+Scikit-learn, Feature Engineering, Model Evaluation
+
+Product:
+Product Metrics, Experimentation, A/B Testing
+
+Tools:
+Git, GitHub, Jupyter, Tableau, AWS
+
+Goal: **visually compact but still readable**.
+
+---
+
+# 8. PROJECT CARD DESIGN
+
+Project cards should include:
+
+Title
+Short description
+Technology badges
+Buttons:
+
+GitHub
+Demo (if available)
+Paper (for research project)
+
+Design:
+
+* rounded corners
+* subtle shadow
+* hover lift animation
+* responsive grid layout
+
+---
+
+# 9. RESUME SECTION
+
+Keep **Download Resume** button.
+
+File path:
+
+`/resume.pdf`
+
+Include comment:
+
+Replace resume.pdf with your latest resume file.
+
+---
+
+# 10. CONTACT SECTION
+
+Contact form fields:
+
+Name
+Email
+Message
+
+Also display:
+
+Email
+LinkedIn
+GitHub
+
+---
+
+# 11. CODE STRUCTURE
+
+Ensure components are modular:
+
+src/components
+
+Navbar.jsx
+Hero.jsx
+About.jsx
+Experience.jsx
+Projects.jsx
+ProjectCard.jsx
+ProductPortfolio.jsx
+Skills.jsx
+Resume.jsx
+Contact.jsx
+Footer.jsx
+
+Store project data in a **JSON array or object** so future projects can be added easily.
+
+---
+
+# 12. FUTURE EXTENSIBILITY
+
+Ensure the architecture supports:
+
+* adding product case studies
+* adding more projects
+* easy editing of project data
+
+Do not break the existing layout or dark mode functionality.
+
+---

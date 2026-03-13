@@ -2,73 +2,59 @@ import { Section } from "./Section";
 
 const EXPERIENCES = [
   {
-    role: "Technical Analyst",
+    role: "Technical Product Analyst",
     org: "Oracle",
     date: "Nov 2024 – Sept 2025",
     location: "Toronto, ON",
-    bullets: [
-      "Drove enterprise adoption for 100+ customers by leading client-facing implementation and post-go-live support for large-scale ERP deployments.",
-      "Resolved 15 high-priority product and integration issues weekly across configuration, workflow, and database layers, eliminating 20% of recurring production defects.",
-      "Decreased repeat support requests by 25% through consultative knowledge-transfer sessions and technical documentation.",
-      "Enabled customer IT teams to independently maintain and extend their NetSuite environments."
-    ]
+    tools: ["SQL", "NetSuite", "ERP Systems", "Data Analysis", "Product Metrics", "REST APIs"],
   },
   {
-    role: "Computational Statistics Intern",
+    role: "Data Science Intern",
     org: "Cognitive Systems Corp.",
     date: "May 2022 – May 2023",
     location: "Waterloo, ON",
-    bullets: [
-      "Advanced human motion detection by designing feature engineering pipelines and ML classifiers (Random Forest, Naive Bayes) for Wi-Fi sensing systems.",
-      "Reached 90% device localization accuracy by analyzing large-scale Wi-Fi time-series data using Monte Carlo simulations and statistical modeling.",
-      "Accelerated experimentation cycles by translating ML outputs into product-ready insights in close collaboration with data science and engineering teams.",
-      "Strengthened platform scalability by validating models using precision, recall, F1 scores, and confusion matrices."
-    ]
+    tools: ["Python", "Machine Learning", "Random Forest", "Naive Bayes", "Monte Carlo", "Statistical Modeling", "F1 Score"],
   },
   {
     role: "Graduate Research Assistant",
     org: "University of Toronto",
-    date: "Sept 2024 – Current",
+    date: "Sept 2024 – Present",
     location: "Mississauga, ON",
-    bullets: [
-      "Improved co-op placement outcomes by grading and providing detailed feedback on 1,000+ submissions per term.",
-      "Streamlined assessment operations by formalizing grading rubrics, accelerating turnaround time by 30%.",
-      "Supported scalability of the experiential education program for 300+ active co-op students annually."
-    ]
-  }
+    tools: ["Research", "Quercus LMS", "Curriculum Design", "Assessment"],
+  },
 ];
 
 export function Experience() {
   return (
-    <Section id="experience" title="Experience" subtitle="My professional and academic journey so far.">
-      <div className="relative border-l border-border/50 ml-4 md:ml-6 space-y-12 pb-8">
+    <Section id="experience" title="Experience" subtitle="My professional journey.">
+      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         {EXPERIENCES.map((exp, idx) => (
-          <div key={idx} className="relative pl-8 md:pl-12 group">
-            {/* Timeline node */}
-            <div className="absolute -left-1.5 top-1.5 w-3 h-3 rounded-full bg-border group-hover:bg-primary transition-colors duration-300 ring-4 ring-background" />
-            <div className="absolute -left-3 top-0 w-6 h-6 rounded-full bg-primary/20 opacity-0 group-hover:opacity-100 scale-50 group-hover:scale-100 transition-all duration-300" />
-            
-            <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-4 gap-2">
-              <div>
-                <h3 className="text-xl md:text-2xl font-bold font-display text-foreground">{exp.role}</h3>
-                <div className="flex flex-col sm:flex-row sm:gap-4 text-muted-foreground">
-                  <h4 className="text-lg text-primary font-medium">{exp.org}</h4>
-                  {exp.location && <span className="text-sm">{exp.location}</span>}
-                </div>
-              </div>
-              <span className="inline-block px-3 py-1 bg-muted rounded-full text-sm font-medium text-muted-foreground whitespace-nowrap self-start">
-                {exp.date}
-              </span>
+          <div
+            key={idx}
+            className="bg-card border border-border/50 rounded-2xl p-6 hover:border-primary/30 hover:shadow-lg hover:shadow-primary/5 transition-all duration-300 group"
+          >
+            <div className="mb-4">
+              <h3 className="text-base font-bold text-foreground mb-1 group-hover:text-primary transition-colors">
+                {exp.role}
+              </h3>
+              <p className="text-sm font-semibold text-muted-foreground">{exp.org}</p>
+              <p className="text-xs text-muted-foreground/70 mt-0.5">{exp.location}</p>
             </div>
-            
-            <ul className="space-y-3 text-muted-foreground">
-              {exp.bullets.map((bullet, bIdx) => (
-                <li key={bIdx} className="relative pl-6">
-                  <span className="absolute left-0 top-2.5 w-1.5 h-1.5 rounded-full bg-muted-foreground/40" />
-                  {bullet}
-                </li>
+
+            <div className="flex flex-wrap gap-1.5 mb-4">
+              {exp.tools.map((tool, tIdx) => (
+                <span
+                  key={tIdx}
+                  className="text-xs px-2 py-0.5 bg-muted text-muted-foreground rounded-md"
+                >
+                  {tool}
+                </span>
               ))}
-            </ul>
+            </div>
+
+            <div className="pt-3 border-t border-border/40">
+              <p className="text-xs font-medium text-muted-foreground">{exp.date}</p>
+            </div>
           </div>
         ))}
       </div>

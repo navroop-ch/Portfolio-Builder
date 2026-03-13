@@ -7,9 +7,9 @@ import { Button } from "@/components/ui/button";
 const NAV_LINKS = [
   { name: "Home", to: "home" },
   { name: "About", to: "about" },
-  { name: "Skills", to: "skills" },
-  { name: "Projects", to: "projects" },
   { name: "Experience", to: "experience" },
+  { name: "Projects", to: "projects" },
+  { name: "Product", to: "product" },
   { name: "Resume", to: "resume" },
   { name: "Contact", to: "contact" },
 ];
