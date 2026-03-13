@@ -1,0 +1,84 @@
+Update the existing React + Tailwind portfolio website with the following layout and content adjustments. Modify existing components rather than rebuilding the site.
+
+1. HERO / HEADER SECTION
+Remove the profile photo from the hero/header section entirely.
+The hero should contain only:
+Name
+Navroop Chandwani
+Subtitle
+Product Enthusiast with Data Science Experience
+Short intro sentence
+Buttons:
+View Projects
+Download Resume
+Social icons:
+LinkedIn
+GitHub
+Email
+Ensure the hero section remains clean, minimal, and balanced after removing the image.
+Center-align the hero content if necessary to maintain visual balance.
+
+2. ABOUT SECTION – ADD PROFILE PHOTO HERE
+Move the profile photo into the About section.
+Layout:
+Two-column layout on desktop:
+Left side:
+Profile photo
+Right side:
+About text
+Mobile layout:
+Photo stacked above text.
+Photo styling:
+Circular crop
+Soft shadow
+Medium size (not dominating)
+Responsive
+Use image file:
+profile.jpg
+Include a comment in code indicating where the image file should be replaced.
+
+3. EDUCATION DETAILS
+Within the About section, include a small Education subsection if it improves clarity.
+Display:
+University of Toronto
+Bachelor of Science – Computer Science & Mathematics
+Bold the following items:
+University of Toronto
+June 2024 (Graduation Year)
+Dean's List
+Example format:
+Education
+University of Toronto
+B.Sc. in Computer Science & Mathematics
+Graduated June 2024
+Dean’s List
+Ensure the styling remains clean and compact within the About section.
+
+4. DATA SCIENCE INTERN ROLE – UPDATE SKILLS
+In the Data Science Intern role at Cognitive Systems, replace the current tools/technologies:
+Remove:
+Monte Carlo
+F1 Score
+Replace them with more concrete Data Science / ML tools such as:
+Python
+Pandas
+Scikit-learn
+Data Cleaning
+Model Evaluation
+Feature Engineering
+Example format:
+Data Science Intern
+Cognitive Systems
+Tools:
+Python, Pandas, Scikit-learn, Feature Engineering, Model Evaluation
+Keep the rest of the experience card unchanged.
+
+5. DESIGN CONSISTENCY
+Ensure these changes maintain:
+clean spacing
+recruiter-friendly readability
+dark mode compatibility
+responsive layout
+visual balance between sections
+Do not modify other sections unless necessary to maintain layout consistency.
+

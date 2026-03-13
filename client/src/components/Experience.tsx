@@ -13,7 +13,7 @@ const EXPERIENCES = [
     org: "Cognitive Systems Corp.",
     date: "May 2022 – May 2023",
     location: "Waterloo, ON",
-    tools: ["Python", "Machine Learning", "Random Forest", "Naive Bayes", "Monte Carlo", "Statistical Modeling", "F1 Score"],
+    tools: ["Python", "Pandas", "Scikit-learn", "Feature Engineering", "Model Evaluation", "Random Forest", "Naive Bayes", "Data Cleaning"],
   },
   {
     role: "Graduate Research Assistant",

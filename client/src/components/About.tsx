@@ -1,40 +1,52 @@
 import { Section } from "./Section";
+import { GraduationCap } from "lucide-react";
 
 export function About() {
   return (
     <Section id="about" title="About Me" subtitle="Who I am and what drives me.">
-      <div className="grid md:grid-cols-5 gap-12 items-center">
-        <div className="md:col-span-2 relative group">
-          <div className="absolute inset-0 bg-gradient-to-tr from-primary to-accent rounded-3xl blur-xl opacity-20 group-hover:opacity-40 transition-opacity duration-500"></div>
-          <div className="relative aspect-square rounded-3xl overflow-hidden border border-border/50 bg-card p-2 shadow-2xl">
-            {/* profile placeholder professional headshot */}
-            <img 
-              src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=80" 
-              alt="Navroop Chandwani" 
-              className="w-full h-full object-cover rounded-2xl grayscale-[20%] group-hover:grayscale-0 transition-all duration-500"
+      <div className="grid md:grid-cols-5 gap-10 md:gap-16 items-start">
+
+        {/* Profile Photo — replace /profile.jpg in client/public/ with your actual headshot */}
+        <div className="md:col-span-2 flex justify-center md:justify-start">
+          <div className="relative w-52 h-52 md:w-64 md:h-64 shrink-0">
+            <div className="absolute inset-0 rounded-full bg-gradient-to-br from-primary/15 to-muted blur-2xl scale-110" />
+            <img
+              src="/profile.jpg"
+              alt="Navroop Chandwani"
+              className="relative w-full h-full object-cover rounded-full border-2 border-border/50 shadow-xl"
             />
           </div>
         </div>
-        
-        <div className="md:col-span-3 space-y-6 text-lg text-muted-foreground leading-relaxed">
+
+        {/* Bio + Education */}
+        <div className="md:col-span-3 space-y-5 text-base text-muted-foreground leading-relaxed">
           <p>
-            I'm a <strong className="text-foreground font-semibold">Computer Science and Mathematics</strong> graduate 
-            from the University of Toronto (Dean's List Scholar, Sept 2019 – June 2024) with a deeply analytical mindset. 
-            My academic foundation in rigorous mathematics and computational thinking has shaped my approach to 
-            problem-solving and data analysis.
+            I specialize in <strong className="text-foreground font-semibold">Data Science, AI, and Product Thinking</strong>.
+            I enjoy analyzing complex datasets, building predictive models, and translating insights into product decisions.
+            My focus is always on the end-user and the business value created.
           </p>
           <p>
-            I specialize in <strong className="text-foreground font-semibold">Data Science, AI, and Product Thinking</strong>. 
-            Over the past few years, I've gathered extensive experience analyzing complex 
-            datasets to solve tangible business problems. Whether it's building predictive 
-            models or conceptualizing a product feature, my focus is always on the end-user 
-            and the business value.
+            When I'm not diving into data or sketching product ideas, I'm exploring the latest in technology,
+            reading about business strategy, or thinking through behavioral economics.
           </p>
-          <p>
-            When I'm not diving into data or sketching out product wireframes, you'll find me exploring the 
-            latest trends in technology, participating in hackathons, or reading up on business strategy and behavioral economics.
-          </p>
+
+          {/* Education */}
+          <div className="pt-4 border-t border-border/50">
+            <div className="flex items-center gap-2 mb-3">
+              <GraduationCap className="w-4 h-4 text-primary shrink-0" />
+              <h4 className="text-sm font-bold text-foreground uppercase tracking-wider">Education</h4>
+            </div>
+            <div className="space-y-0.5">
+              <p className="font-semibold text-foreground text-sm">University of Toronto</p>
+              <p className="text-sm text-muted-foreground">B.Sc. in Computer Science &amp; Mathematics</p>
+              <p className="text-sm text-muted-foreground">
+                Graduated <strong className="text-foreground">June 2024</strong> &nbsp;·&nbsp;{" "}
+                <strong className="text-foreground">Dean's List</strong>
+              </p>
+            </div>
+          </div>
         </div>
+
       </div>
     </Section>
   );
