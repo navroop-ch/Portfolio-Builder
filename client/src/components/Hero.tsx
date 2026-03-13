@@ -58,7 +58,7 @@ export function Hero() {
             </Button>
           </ScrollLink>
 
-          <a href="/resume.pdf" target="_blank" rel="noopener noreferrer">
+          <a href="/resume.pdf" download>
             <Button variant="outline" size="default" className="rounded-full gap-2 px-6 border-border/60 hover:bg-muted/50">
               <Download className="w-4 h-4" />
               Download Resume

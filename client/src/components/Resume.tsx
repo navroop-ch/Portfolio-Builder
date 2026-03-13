@@ -20,7 +20,8 @@ export function Resume() {
         
         {/* Important Note for Developers: 
             Ensure `resume.pdf` is placed in the `client/public/` directory so it serves at `/resume.pdf`. */}
-        <a href="/resume.pdf" target="_blank" rel="noopener noreferrer">
+        {/* Replace client/public/resume.pdf with your actual resume file */}
+        <a href="/resume.pdf" download>
           <Button size="lg" className="rounded-full px-8 gap-2 bg-gradient-to-r from-primary to-primary/80 hover:shadow-lg hover:shadow-primary/30 transition-all">
             <Download className="w-5 h-5" />
             Download Resume (PDF)
